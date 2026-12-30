@@ -57,7 +57,7 @@ cargo live
 
 `cargo live` is an alias in `.cargo/config.toml` for `cargo run` with the `slint/live-preview` feature and `SLINT_LIVE_PREVIEW=1`.
 Use the same feature and environment variable with `cargo build` and `cargo check`.
-If changes in a large UI take seconds to show, use `cargo live-fast`, which optimizes the dependencies.
+If changes in a large UI take seconds to show, set `opt-level = 1` for the dependencies, as the README describes.
 
 The running application reloads the `.slint` files when you save them, with no rebuild or restart.
 The state your code set, such as properties and models, stays in place.

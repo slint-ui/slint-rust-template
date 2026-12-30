@@ -1,8 +1,6 @@
 [alias]
 # Runs the application and shows changes to .slint files without a rebuild
 live = ["run", "--features", "slint/live-preview", "--config", "env.SLINT_LIVE_PREVIEW='1'"]
-# The same with optimized dependencies: a longer first build, then faster updates
-live-fast = ["live", "--config", "profile.dev.package.'*'.opt-level=1"]
 
 [target.x86_64-pc-windows-msvc]
 # Increase default stack size to avoid running out of stack
