@@ -41,7 +41,7 @@ Run `cargo live` again after you change Rust code, or rename a property or callb
 Use `cargo run` and `cargo build` for everything else, such as tests and releases.
 
 If a large UI takes seconds to update, add this to `Cargo.toml`.
-The next build takes longer, once.
+It makes updates and rebuilds faster, but the first build takes more than twice as long.
 
 ```toml
 [profile.dev.package."*"]
