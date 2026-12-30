@@ -29,6 +29,14 @@ Rust code, how to react to callbacks, get and set properties, and use basic widg
 
 We recommend using an IDE for development, along with our [LSP-based IDE integration for `.slint` files](https://github.com/slint-ui/slint/blob/master/tools/lsp/README.md). You can also load this project directly in [Visual Studio Code](https://code.visualstudio.com) and install our [Slint extension](https://marketplace.visualstudio.com/items?itemName=Slint.slint).
 
+## License
+
+You can use, change, and sell the code in this template without any conditions.
+Choose your own license for your application.
+The `LICENSE` file is an MIT license to fill in: add the year and your name, or replace the file.
+
+Slint has its own licenses, some of them free of charge. See [Slint's licensing options](https://slint.dev/pricing).
+
 ## Next Steps
 
 We hope that this template helps you get started, and that you enjoy exploring making user interfaces with Slint. To learn more
