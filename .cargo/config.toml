@@ -1,3 +1,7 @@
+[alias]
+# Runs the application and shows changes to .slint files without a rebuild
+live = ["run", "--features", "slint/live-preview", "--config", "env.SLINT_LIVE_PREVIEW='1'"]
+
 [target.x86_64-pc-windows-msvc]
 # Increase default stack size to avoid running out of stack
 # space in debug builds. The size matches Linux's default.

@@ -52,15 +52,17 @@ While you work on the UI, build and run the application with live preview.
 It compiles much faster, because the `.slint` files aren't compiled to native code.
 
 ```sh
-SLINT_LIVE_PREVIEW=1 cargo run --features slint/live-preview
+cargo live
 ```
 
-Use the same environment variable and feature with `cargo build` and `cargo check`.
+`cargo live` is an alias in `.cargo/config.toml` for `cargo run` with the `slint/live-preview` feature and `SLINT_LIVE_PREVIEW=1`.
+Use the same feature and environment variable with `cargo build` and `cargo check`.
+If changes in a large UI take seconds to show, set `opt-level = 1` for all dependencies, as the README describes.
 
 The running application reloads the `.slint` files when you save them, with no rebuild or restart.
 The state your code set, such as properties and models, stays in place.
 Rebuild when you rename a property or callback that the code uses.
-Use live preview only during development, and keep it out of the build files.
+Use live preview only during development, and keep the feature out of `Cargo.toml`.
 
 ## Working on the UI
 

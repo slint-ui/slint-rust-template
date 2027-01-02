@@ -27,6 +27,32 @@ Rust code, how to react to callbacks, get and set properties, and use basic widg
     cargo run
     ```
 
+## Change the UI Without a Rebuild
+
+```
+cargo live
+```
+
+`cargo live` is an alias in `.cargo/config.toml`.
+It runs the application with [live preview](https://docs.slint.dev/latest/docs/slint/guide/tooling/live-preview/).
+Save a `.slint` file, and the running application shows the change.
+It keeps its state, and Rust doesn't compile the UI again.
+
+Run `cargo live` again after you change Rust code, or rename a property or callback that the Rust code uses.
+Use `cargo run` and `cargo build` for everything else, such as tests and releases.
+
+If changes in a large UI take seconds to show, replace the `[profile.dev.package]` section in `Cargo.toml` with this:
+
+```toml
+[profile.dev.package."*"]
+opt-level = 1
+```
+
+It optimizes all dependencies instead of only those that compile `.slint` files.
+The next build takes longer, once.
+
+## Editor
+
 We recommend using an IDE for development, along with our [LSP-based IDE integration for `.slint` files](https://github.com/slint-ui/slint/blob/master/tools/lsp/README.md). You can also load this project directly in [Visual Studio Code](https://code.visualstudio.com) and install our [Slint extension](https://marketplace.visualstudio.com/items?itemName=Slint.slint).
 
 ## Next Steps
