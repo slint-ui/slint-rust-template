@@ -11,6 +11,12 @@ slint = "1.19.0"
 [build-dependencies]
 slint-build = "1.19.0"
 
+# Optimize the packages that compile .slint files, so that UI changes build and show faster
+[profile.dev.package]
+i-slint-compiler.opt-level = 1
+i-slint-core.opt-level = 1
+rowan.opt-level = 1
+
 [profile.release]
 codegen-units = 1
 lto = true
