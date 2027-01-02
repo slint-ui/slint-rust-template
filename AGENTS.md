@@ -62,6 +62,16 @@ The state your code set, such as properties and models, stays in place.
 Rebuild when you rename a property or callback that the code uses.
 Use live preview only during development, and keep it out of the build files.
 
+## UI Tests
+
+The tests in `tests` use [Slint UI Testing](https://testing.slint.dev), and run with `cd tests && uv run pytest`.
+They build the application with the `slint/system-testing` feature.
+Keep this feature out of `Cargo.toml`, because it isn't for applications that you ship.
+When you change what the UI does, update the tests or add new ones.
+
+They need access to the `slint-testing` package.
+If the package index answers with 401, tell the user to follow the [installation steps](https://testing.slint.dev/install/), and don't ask for the token.
+
 ## Working on the UI
 
 - Check `.slint` changes without a full build with `slint-viewer --check .`.
