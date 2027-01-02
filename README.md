@@ -29,6 +29,28 @@ Rust code, how to react to callbacks, get and set properties, and use basic widg
 
 We recommend using an IDE for development, along with our [LSP-based IDE integration for `.slint` files](https://github.com/slint-ui/slint/blob/master/tools/lsp/README.md). You can also load this project directly in [Visual Studio Code](https://code.visualstudio.com) and install our [Slint extension](https://marketplace.visualstudio.com/items?itemName=Slint.slint).
 
+## Test the UI
+
+The `tests` folder has a small test that uses [Slint UI Testing](https://testing.slint.dev).
+It builds the application with support for UI tests, clicks the button, and checks that the counter goes up.
+
+UI Testing is an add-on to your Slint license, see the [pricing page](https://slint.dev/pricing).
+You don't need it to build and run the application.
+
+The test is written in Python, so install [uv](https://docs.astral.sh/uv/) first.
+Sign in with your Slint account, once per computer:
+
+```
+uv run https://testing.slint.dev/login.py login
+```
+
+Then run the test:
+
+```
+cd tests
+uv run pytest
+```
+
 ## Next Steps
 
 We hope that this template helps you get started, and that you enjoy exploring making user interfaces with Slint. To learn more
